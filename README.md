@@ -149,3 +149,11 @@ npm test
 [排盘测试](test/chart.test.cjs)覆盖历法边界、星位、四化和运限。[书例测试](test/books.test.cjs)核对参考资料中明确给出的条件。[离线包测试](test/portable.test.cjs)在临时目录模拟各平台路径，对比离线包和源码的输出，不覆盖客户端界面和自动发现。提交规则变更时，请附上相应的测试用例。
 
 传统术数解读仅供文化研究与自我观察。
+
+## 微信交流
+
+用微信扫描下方二维码，或在「搜一搜」中搜索 **此间星使SZ**。
+
+<p align="center">
+  <img src="assets/wechat.png" alt="此间星使SZ 微信二维码" width="560">
+</p>
