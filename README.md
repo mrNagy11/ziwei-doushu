@@ -77,7 +77,15 @@ npm run build
 
 ## 命令行
 
-排盘脚本可以独立运行。安装依赖后无需联网，结果以 JSON 输出到终端。在含有 SKILL.md 的目录中运行下列命令。文字解读由客户端加载 [SKILL.md](SKILL.md) 后完成。
+在 `SKILL.md` 所在目录运行排盘脚本。默认输出 JSON，加上 `--markdown` 可以把命盘保存为 Markdown 表格。文字解读由客户端加载 [SKILL.md](SKILL.md) 后完成。
+
+**导出中文命盘**
+
+```sh
+node scripts/chart.cjs --date 2000-02-05 --time 08:30 --gender 女 --school heluo --year 2025 --markdown > chart.md
+```
+
+表格从命宫起排，标出身宫、空宫及对宫。北派另列十二宫飞化。文件含出生资料，请妥善保管。
 
 **公历排盘与流年**
 
@@ -101,6 +109,7 @@ node scripts/chart.cjs --calendar lunar --date 2023-02-16 --leap --time 23:10 --
 | `--school` | `heluo` 北派河洛，`zhongzhou` 中州派 | `heluo` |
 | `--zi` | `23` 晚上十一点换日，`00` 午夜换日 | `23` |
 | `--year` | 目标农历年，限虚岁 1–120 | 省略时不展开限年叠宫 |
+| `--markdown` | 用中文表格显示命盘及所选年份的运限摘要 | 关闭，输出完整 JSON |
 
 <details>
 <summary>查看公历示例的部分 JSON 输出</summary>

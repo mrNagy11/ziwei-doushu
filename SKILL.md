@@ -34,6 +34,8 @@ node scripts/chart.cjs --calendar lunar --date 2023-02-16 --leap --time 23:10 --
 - 只排盘默认 heluo。综合断命未指定流派时分别运行 heluo 和 zhongzhou，分栏列异同。用户指定一派则只用该派。错误时报告缺项或具体原因，禁止凭语言模型补排。检查十二地支、十四正曜各出现一次，核对命身、来因与四化落宫。
 - 只排盘给出日期、年干支、命身、五行局、生年四化和十二宫表（宫名、干支、正曜、辅煞、大限），北派另列来因和自化。要求全盘再列杂曜与全部飞化。仅问专题时只展示相关证据。
 
+用户需要可复制的中文命盘表时，在命令末尾加 `--markdown`。需要杂曜、三合和完整叠宫时读取默认 JSON。仅在用户要求保存时写入文件。
+
 ## 断命
 
 先读 [宫位与取象](references/reading.md)。按需读 [中州星系](references/zhongzhou.md) 或 [北派河洛](references/heluo.md)。核对出处、口径或争议时查 [资料说明](references/sources.md)。

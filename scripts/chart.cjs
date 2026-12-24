@@ -18,6 +18,7 @@ function chart(args) {
   const options = Object.fromEntries(['date','time','gender','school','calendar','zi','year']
     .map(key => [key, {type:'string'}]))
   options.leap = {type:'boolean'}
+  options.markdown = {type:'boolean'}
   const {values:v, tokens} = parseArgs({args, options, tokens:true})
   if (new Set(tokens.map(t=>t.name)).size !== tokens.length) throw Error('请勿重复传参')
   const {date,time,gender,school='heluo',calendar='solar',zi='23',leap=false,year} = v
@@ -78,8 +79,45 @@ function chart(args) {
   }
   return out
 }
+function markdown(a) {
+  const ps = a.十二宫
+  const start = ps.findIndex(p=>p.宫==='命宫')
+  const ordered = ps.map((_,i)=>ps[(start-i+12)%12])
+  const lines = [
+    '# 紫微斗数命盘 · '+(a.流派==='heluo'?'北派河洛':'中州派'), '',
+    [a.出生公历+' '+a.输入.time,a.输入.gender,a.排盘农历+a.时辰,a.年干支,a.换日+'换日'].join(' · '), '',
+    [a.五行局,'命宫在'+a.命宫,'身宫在'+a.身宫,...(a.来因宫?['来因宫为'+a.来因宫]:[])].join(' · '), '',
+    '**生年四化**　'+a.生年四化.join('，'), '',
+    '| 宫位 | 干支 | 正曜 | 辅煞 | 对宫 | 大限虚岁 |',
+    '| --- | --- | --- | --- | --- | --- |'
+  ]
+  for (const p of ordered) {
+    const name = p.宫+(p.干支[1]===a.身宫?'（身宫）':'')
+    lines.push('| '+[name,p.干支,p.正曜.join('、')||'空宫',p.辅煞.join('、')||'—',
+      p.对宫,p.大限虚岁.join('–')].join(' | ')+' |')
+  }
+  if (a.运限) {
+    const y=a.运限
+    lines.push('', '## 农历 '+y.农历年+' 年 · 虚岁 '+y.虚岁,'')
+    for (const key of ['大限','流年']) {
+      const layer=y[key]
+      if (typeof layer==='string') lines.push('大限：'+layer,'')
+      else lines.push('**'+key+' '+layer.干支+'**　命宫落本命'+layer.命宫落本命+'，官禄落本命'+layer.叠宫.官禄,
+        '',layer.四化落本命.join('，'),'')
+    }
+  }
+  if (a.流派==='heluo') {
+    lines.push('','## 宫干飞化','','| 发出宫 | 禄 | 权 | 科 | 忌 |','| --- | --- | --- | --- | --- |')
+    for (const p of ordered) lines.push('| '+[p.宫+'（'+p.干支+'）',...p.宫干飞化].join(' | ')+' |')
+  }
+  return lines.join('\n').trimEnd()
+}
 module.exports = chart
 if (require.main===module) {
-  try { console.log(JSON.stringify(chart(process.argv.slice(2)),null,2)) }
+  try {
+    const args=process.argv.slice(2)
+    const result=chart(args)
+    console.log(args.includes('--markdown')?markdown(result):JSON.stringify(result,null,2))
+  }
   catch(e) { console.error(e.message); process.exitCode=1 }
 }

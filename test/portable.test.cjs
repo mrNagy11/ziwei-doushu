@@ -34,3 +34,24 @@ test('离线技能包可从其他工作目录运行，结果与源码一致', t 
     }
   }
 })
+
+test('中文表按命宫起排，两派分开显示飞化和运限', t => {
+  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'ziwei-md-'))
+  t.after(()=>fs.rmSync(tmp,{recursive:true,force:true}))
+  build(tmp)
+  for(const school of ['heluo','zhongzhou']){
+    const args=['--date','2000-02-05','--time','08:30','--gender','女','--school',school,
+      '--year',school==='heluo'?'2025':'2000']
+    const a=chart(args)
+    const text=execFileSync(process.execPath,[path.join(tmp,'scripts/chart.cjs'),...args,'--markdown'],{encoding:'utf8'})
+    const rows=text.split('##')[0].split('\n').filter(s=>s.startsWith('| ')).slice(2)
+    assert.equal(rows.length,12)
+    assert.ok(rows[0].startsWith('| 命宫 | 丙戌 |'))
+    assert.equal(rows.filter(s=>s.includes('（身宫）')).length,1)
+    assert.ok(text.includes(a.生年四化.join('，')))
+    assert.ok(text.includes(a.运限.流年.四化落本命.join('，')))
+    assert.equal(text.includes('未起限'),school==='zhongzhou')
+    assert.equal(text.includes('## 宫干飞化'),school==='heluo')
+    if(school==='heluo') for(const p of a.十二宫) assert.ok(text.includes(p.宫干飞化.join(' | ')))
+  }
+})
