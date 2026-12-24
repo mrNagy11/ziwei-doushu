@@ -11,7 +11,7 @@ function build(destination) {
     fs.mkdirSync(path.dirname(target), { recursive: true })
     fs.writeFileSync(target, data)
   }
-  for (const file of ['SKILL.md', 'agents/openai.yaml', 'references/reading.md',
+  for (const file of ['LICENSE', 'SKILL.md', 'agents/openai.yaml', 'references/reading.md',
     'references/heluo.md', 'references/zhongzhou.md', 'references/sources.md']) {
     write(file, read(file))
   }

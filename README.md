@@ -4,11 +4,14 @@
 
 紫微斗数排盘与解读 · 北派河洛与中州派<br>DeepSeek Harness (DSH) · Claude Code · WorkBuddy · Codex
 
+作者：[此间星使SZ](https://github.com/zcywazzt)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Tests](https://github.com/zcywazzt/ziwei-doushu/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/zcywazzt/ziwei-doushu/actions/workflows/test.yml)
 [![Release](https://img.shields.io/github/v/release/zcywazzt/ziwei-doushu)](https://github.com/zcywazzt/ziwei-doushu/releases/latest)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-43853d?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 
-[安装](#安装) · [快速开始](#快速开始) · [命令行](#命令行) · [排盘规则](#排盘规则) · [参与贡献](#参与贡献)
+[安装](#安装) · [快速开始](#快速开始) · [命令行](#命令行) · [排盘规则](#排盘规则) · [参与贡献](#参与贡献) · [开源协议](#开源协议)
 
 </div>
 
@@ -21,7 +24,7 @@
 
 ## 安装
 
-推荐下载 [ziwei-doushu-portable.zip](https://github.com/zcywazzt/ziwei-doushu/releases/download/v0.2.0/ziwei-doushu-portable.zip)。同一份安装包适用于下列客户端。排盘需要本地 [Node.js](https://nodejs.org/) 20 或更高版本和命令执行权限。离线包内置排盘依赖，无需 npm。
+推荐下载 [ziwei-doushu-portable.zip](https://github.com/zcywazzt/ziwei-doushu/releases/latest/download/ziwei-doushu-portable.zip)。同一份安装包适用于下列客户端。排盘需要本地 [Node.js](https://nodejs.org/) 20 或更高版本和命令执行权限。离线包内置排盘依赖，无需 npm。
 
 解压后将整个 `ziwei-doushu` 文件夹复制到对应的技能目录。以下路径相对项目根目录，`~/` 表示用户主目录。任选一处安装即可。
 
@@ -149,6 +152,14 @@ npm test
 [排盘测试](test/chart.test.cjs)覆盖历法边界、星位、四化和运限。[书例测试](test/books.test.cjs)核对参考资料中明确给出的条件。[离线包测试](test/portable.test.cjs)在临时目录模拟各平台路径，对比离线包和源码的输出，不覆盖客户端界面和自动发现。提交规则变更时，请附上相应的测试用例。
 
 传统术数解读仅供文化研究与自我观察。
+
+## 开源协议
+
+Copyright © 2026 [此间星使SZ](https://github.com/zcywazzt)
+
+项目代码和文档采用 [MIT License](LICENSE)。允许商用、修改和再分发。复制或分发本软件或其实质性部分时，请保留版权声明与许可声明。
+
+离线包中的第三方依赖遵循各自的许可协议，详见包内的 `THIRD_PARTY_NOTICES.txt`。
 
 ## 微信交流
 

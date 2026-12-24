@@ -15,8 +15,11 @@ test('离线技能包可从其他工作目录运行，结果与源码一致', t 
   for (const dir of paths) {
     const target = path.join(tmp,dir,'ziwei-doushu')
     build(target)
+    assert.equal(fs.readFileSync(path.join(target,'LICENSE'),'utf8'),
+      fs.readFileSync(path.join(__dirname,'../LICENSE'),'utf8'))
+    assert.ok(fs.readFileSync(path.join(target,'THIRD_PARTY_NOTICES.txt'),'utf8').includes('iztro '))
     const md = fs.readFileSync(path.join(target,'SKILL.md'),'utf8')
-    assert.match(md,/^---\r?\nname: ziwei-doushu\r?\ndescription: .+\r?\n---/)
+    assert.match(md,/^---\r?\nname: ziwei-doushu\r?\ndescription: .+\r?\nlicense: MIT\r?\nmetadata:\r?\n  author: "此间星使SZ"\r?\n---/)
     for (const [,ref] of md.matchAll(/\]\((references\/[^)]+)\)/g)) {
       assert.ok(fs.existsSync(path.join(target,ref)))
     }

@@ -3,7 +3,7 @@
     "iztro": "2.7.1"
   },
   "name": "ziwei-doushu",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "scripts": {
     "test": "node --test",
     "build": "node scripts/portable.cjs"
@@ -11,5 +11,7 @@
   "engines": {
     "node": ">=20"
   },
-  "private": true
+  "private": true,
+  "license": "MIT",
+  "author": "此间星使SZ"
 }
