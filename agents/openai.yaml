@@ -1,0 +1,4 @@
+interface:
+  display_name: "紫微斗数"
+  short_description: "公农历排盘、十二宫解读、中州星系与北派河洛四化分派对读"
+  default_prompt: "请用 $ziwei-doushu 排出命盘，分派说明事业倾向和判断依据。"

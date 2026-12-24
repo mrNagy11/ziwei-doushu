@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "iztro": "2.7.1"
+  },
+  "name": "ziwei-doushu",
+  "version": "0.1.0",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true
+}
