@@ -172,30 +172,10 @@ Copyright © 2026 [此间星使SZ](https://github.com/zcywazzt)
 
 ## 微信交流
 
-微信搜一搜 **此间星使SZ**，或用微信扫描下方二维码。
+在微信「搜一搜」中搜索 **此间星使SZ**，或[在微信中打开](http://weixin.qq.com/r/mp/p0yIkN-EUoItrZvz9xm1)。
 
-<pre>
-⠀
-⠀
-    █▀▀▀▀▀█ ▀█ ██ ▀ ██ ▄ ▀▄▀█ █▀▀▀▀▀█
-    █ ███ █ ▄ ▄█▄▀▄▀▀▄▄██▀▄ ▀ █ ███ █
-    █ ▀▀▀ █ █▀█▄█▄█ ▄▄██▀██▀▄ █ ▀▀▀ █
-    ▀▀▀▀▀▀▀ █ █▄█ █▄█▄▀ ▀▄█▄▀ ▀▀▀▀▀▀▀
-    █▄▄▄█ ▀█▀▀▀ ▀▄▄▄█▀█▀█▀██▀▀▀█▀█▄▄█
-    ▄▄   █▀ ▄ █ ▀ ▄███▄ ██▀█▀ ▄  ▀ █
-    ▀▀█▄▄▀▀█▄▀▄█ █▀ ▄▄▀▄▀  █  ██▀█▄
-     ▄▀ ▄▄▀▀█▄▄  ██ ▀▄██▄█▀█▀█▄▀█  ▀
-    ▀█▄█ █▀▀ █▀ █▀ █▀█▄ ▀███▀▄▀ ▀███
-     ▄ ▄▄█▀███▄▀▄ ███ ▀▄█ ▄█  █  ▀  ▄
-    ▄█▄▀ ▄▀██ █▀▄▀█ ▀▄▄▄▄ ▀█▄ ▀█▀█▄▄
-      █ ▄▀▀▄ ██▄▄ ▄█▄██ ▀█▀▀ █ ▄▀  ▀▄
-    ▀▀▀ ▀▀▀▀▄▄▀█▄▀▀▄█▀ ▀▀▀ ██▀▀▀█ ▄▄▄
-    █▀▀▀▀▀█ ▀█ █▄ ▀▀ █▄▄▀█▀ █ ▀ ██ █▄
-    █ ███ █ ▀  ▀▀▀ ▀▄ ▀█▀▄▄▄█▀█▀██ █
-    █ ▀▀▀ █  ▀ ██▀▀ ▀█ █▄▄▄▀█▄▀█▀ ▀
-    ▀▀▀▀▀▀▀ ▀  ▀▀  ▀ ▀▀ ▀▀▀▀▀▀  ▀ ▀ ▀
-⠀
-⠀
-</pre>
+[下载二维码 PNG](https://github.com/zcywazzt/ziwei-doushu/releases/download/v0.2.2/wechat.png) · [下载离线扫码页](https://github.com/zcywazzt/ziwei-doushu/releases/download/v0.2.2/wechat.html) · [SVG 原图](assets/wechat.svg)
 
-[微信原链接](http://weixin.qq.com/r/mp/p0yIkN-EUoItrZvz9xm1) · [查看 SVG 原图](assets/wechat.svg)
+<p align="center">
+  <img src="https://github.com/zcywazzt/ziwei-doushu/releases/download/v0.2.2/wechat.png" alt="此间星使SZ 微信二维码" width="560">
+</p>
