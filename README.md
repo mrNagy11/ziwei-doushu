@@ -172,7 +172,8 @@ Copyright © 2026 [此间星使SZ](https://github.com/zcywazzt)
 
 ## 微信交流
 
-在微信「搜一搜」中搜索 **此间星使SZ**，或[在微信中打开](http://weixin.qq.com/r/mp/p0yIkN-EUoItrZvz9xm1)。
+<details>
+<summary><strong>此间星使SZ</strong> · 查看微信二维码</summary>
 
 <pre>
 █▀▀▀▀▀█ █▄▄▀█ ▀▀▄▄█ ▀ █▀▀▀▀▀█
@@ -192,6 +193,6 @@ Copyright © 2026 [此间星使SZ](https://github.com/zcywazzt)
 ▀▀▀▀▀▀▀ ▀▀      ▀▀ ▀▀ ▀ ▀▀  ▀
 </pre>
 
-如果方格之间有空隙或显示不全，请[下载文字扫码页](https://github.com/zcywazzt/ziwei-doushu/releases/download/v0.2.2/wechat-text.html)，用浏览器打开。
+[微信打开](http://weixin.qq.com/r/mp/p0yIkN-EUoItrZvz9xm1) · [保存二维码](https://github.com/zcywazzt/ziwei-doushu/releases/download/v0.2.2/wechat.png) · [离线扫码页](https://github.com/zcywazzt/ziwei-doushu/releases/download/v0.2.2/wechat-text.html) · [SVG](assets/wechat.svg)
 
-[下载二维码 PNG](https://github.com/zcywazzt/ziwei-doushu/releases/download/v0.2.2/wechat.png) · [下载离线扫码页](https://github.com/zcywazzt/ziwei-doushu/releases/download/v0.2.2/wechat.html) · [SVG 原图](assets/wechat.svg)
+</details>
