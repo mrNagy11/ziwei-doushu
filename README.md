@@ -175,5 +175,5 @@ Copyright © 2026 [此间星使SZ](https://github.com/zcywazzt)
 用微信扫描下方二维码，或在「搜一搜」中搜索 **此间星使SZ**。
 
 <p align="center">
-  <img src="assets/wechat.png" alt="此间星使SZ 微信二维码" width="560">
+  <img src="assets/wechat.svg" alt="此间星使SZ 微信二维码" width="560">
 </p>
