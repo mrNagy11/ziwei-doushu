@@ -3,9 +3,10 @@
     "iztro": "2.7.1"
   },
   "name": "ziwei-doushu",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "build": "node scripts/portable.cjs"
   },
   "engines": {
     "node": ">=20"

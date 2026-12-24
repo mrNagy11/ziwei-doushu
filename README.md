@@ -2,7 +2,7 @@
 
 # 紫微斗数 · Ziwei Doushu
 
-面向 Codex 的紫微斗数排盘与解读 Skill，支持北派河洛与中州派。
+紫微斗数排盘与解读 · 北派河洛与中州派<br>DeepSeek Harness (DSH) · Claude Code · WorkBuddy · Codex
 
 [![Tests](https://github.com/zcywazzt/ziwei-doushu/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/zcywazzt/ziwei-doushu/actions/workflows/test.yml)
 [![Release](https://img.shields.io/github/v/release/zcywazzt/ziwei-doushu)](https://github.com/zcywazzt/ziwei-doushu/releases/latest)
@@ -17,28 +17,44 @@
 - **本命排盘**　支持公历、农历和闰月，列出命身宫、五行局、十二宫星曜、生年四化与大限。
 - **分派解读**　北派河洛提供来因宫、宫干飞化及向心、离心自化。中州派结合星系、三方四正与借星安宫解读。可对照两派的判断依据。
 - **运限分析**　按农历年计算虚岁、大限、流年四化及叠宫，标明对应的本命宫位。
-- **已有命盘**　可在 Codex 中直接提交命盘图片或文字，按原盘核对星位和四化。
+- **已有命盘**　可提交命盘文字，支持图像输入的客户端也可读取命盘图片，按原盘核对星位和四化。
 
 ## 安装
 
-需要 [Node.js](https://nodejs.org/) 20 或更高版本及 npm。以下命令适用于 macOS、Linux 和 Windows PowerShell。
+推荐下载 [ziwei-doushu-portable.zip](https://github.com/zcywazzt/ziwei-doushu/releases/download/v0.2.0/ziwei-doushu-portable.zip)。同一份安装包适用于下列客户端。排盘需要本地 [Node.js](https://nodejs.org/) 20 或更高版本和命令执行权限。离线包内置排盘依赖，无需 npm。
+
+解压后将整个 `ziwei-doushu` 文件夹复制到对应的技能目录。以下路径相对项目根目录，`~/` 表示用户主目录。任选一处安装即可。
+
+| 客户端 | 安装后的入口文件 | 调用方式 |
+| --- | --- | --- |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/skills.zh.md) | `.dsh/skills/ziwei-doushu/SKILL.md` 或 `~/.agents/skills/ziwei-doushu/SKILL.md` | 用自然语言指定 `ziwei-doushu` |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/ziwei-doushu/SKILL.md` 或 `~/.claude/skills/ziwei-doushu/SKILL.md` | `/ziwei-doushu` |
+| [WorkBuddy](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Project) 本地项目 | `.codebuddy/skills/ziwei-doushu/SKILL.md` | 打开该工作目录，在对话中指定技能名 |
+| [Codex](https://github.com/openai/skills) | `~/.agents/skills/ziwei-doushu/SKILL.md` | `$ziwei-doushu` |
+
+重新打开项目或新建会话。若找不到技能，请检查是否多套了一层同名目录。WorkBuddy 云端任务无法直接使用本地文件。没有执行权限时，可在终端排盘后将结果交给客户端解读。
+
+<details>
+<summary>从源码构建离线包</summary>
 
 ```sh
-git clone https://github.com/zcywazzt/ziwei-doushu.git ~/.codex/skills/ziwei-doushu
-cd ~/.codex/skills/ziwei-doushu
+git clone https://github.com/zcywazzt/ziwei-doushu.git
+cd ziwei-doushu
 npm ci --ignore-scripts --no-audit --no-fund
+npm test
+npm run build
 ```
 
-也可以从 [Releases](https://github.com/zcywazzt/ziwei-doushu/releases/latest) 下载安装包。解压后确认入口文件位于 `~/.codex/skills/ziwei-doushu/SKILL.md`，进入该目录后执行上面的 `npm ci` 命令。
+将生成的 `dist/ziwei-doushu` 目录复制到上表对应位置。源码版和离线包共用同一份 [SKILL.md](SKILL.md)。`agents/openai.yaml` 只提供可选的 Codex 界面信息。离线包附带第三方许可声明。
 
-安装完成后重启 Codex。
+</details>
 
 ## 快速开始
 
-在 Codex 中输入以下请求。
+在上述客户端中均可使用同一条请求。
 
 ```text
-$ziwei-doushu 公历 2000 年 2 月 5 日 08:30，女，按当地钟表时间排盘。
+请使用 ziwei-doushu 排盘。公历 2000 年 2 月 5 日 08:30，女，按当地钟表时间。
 请列出十二宫，对比北派河洛与中州派的生年四化，并说明差异。
 ```
 
@@ -58,7 +74,7 @@ $ziwei-doushu 公历 2000 年 2 月 5 日 08:30，女，按当地钟表时间排
 
 ## 命令行
 
-排盘脚本可以独立运行。安装依赖后无需联网，结果以 JSON 输出到终端。文字解读由 Codex 加载 [SKILL.md](SKILL.md) 后完成。
+排盘脚本可以独立运行。安装依赖后无需联网，结果以 JSON 输出到终端。在含有 SKILL.md 的目录中运行下列命令。文字解读由客户端加载 [SKILL.md](SKILL.md) 后完成。
 
 **公历排盘与流年**
 
@@ -130,6 +146,6 @@ node scripts/chart.cjs --calendar lunar --date 2023-02-16 --leap --time 23:10 --
 npm test
 ```
 
-[排盘测试](test/chart.test.cjs)覆盖历法边界、星位、四化和运限。[书例测试](test/books.test.cjs)核对参考资料中明确给出的条件。提交规则变更时，请附上相应的测试用例。
+[排盘测试](test/chart.test.cjs)覆盖历法边界、星位、四化和运限。[书例测试](test/books.test.cjs)核对参考资料中明确给出的条件。[离线包测试](test/portable.test.cjs)在临时目录模拟各平台路径，对比离线包和源码的输出，不覆盖客户端界面和自动发现。提交规则变更时，请附上相应的测试用例。
 
 传统术数解读仅供文化研究与自我观察。
