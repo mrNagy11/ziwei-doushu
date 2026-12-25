@@ -2,18 +2,55 @@
 
 # 紫微斗数 · Ziwei Doushu
 
-紫微斗数排盘与解读 · 北派河洛与中州派<br>DeepSeek Harness (DSH) · Claude Code · WorkBuddy · Codex
+**简体中文**　·　[English](README.en.md)
 
-作者：[此间星使SZ](https://github.com/zcywazzt)
+**一张命盘，两派对读。** 从十二宫星曜追到每一笔四化的出处。
+
+DeepSeek Harness (DSH) · Claude Code · WorkBuddy · Codex
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Tests](https://github.com/zcywazzt/ziwei-doushu/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/zcywazzt/ziwei-doushu/actions/workflows/test.yml)
 [![Release](https://img.shields.io/github/v/release/zcywazzt/ziwei-doushu)](https://github.com/zcywazzt/ziwei-doushu/releases/latest)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-43853d?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 
-[安装](#安装) · [快速开始](#快速开始) · [命令行](#命令行) · [排盘规则](#排盘规则) · [参与贡献](#参与贡献) · [开源协议](#开源协议)
+[下载离线包](https://github.com/zcywazzt/ziwei-doushu/releases/latest/download/ziwei-doushu-portable.zip) · [快速开始](#快速开始) · [安装](#安装) · [命令行](#命令行) · [排盘规则](#排盘规则) · [参与贡献](#参与贡献)
+
+作者 [此间星使SZ](https://github.com/zcywazzt) · [MIT 开源协议](#开源协议)
 
 </div>
+
+**同一个出生时间，为什么一张盘写太阴化科，另一张却写天府化科？** 这个 Skill 把北派河洛和中州派的四化表分开计算。你可以在对话里追问某颗星为什么落在这里，也可以把两张盘导出，逐宫核对。
+
+- **学斗数**　从一条判断追到宫位、星曜和四化，再对照[讲义页码](references/sources.md)查原文。
+- **核对命盘**　遇到晚子时或闰月，换一个参数重排，看看哪些宫位变了。
+- **做自己的工具**　排盘脚本可独立离线运行，输出 JSON 或 Markdown。使用聊天客户端时，请留意它对出生资料的处理方式。
+
+## 快速开始
+
+安装后，试试这个虚构的出生时间。
+
+```text
+请使用 ziwei-doushu 排盘。公历 2000 年 2 月 5 日 08:30，女，按当地钟表时间。
+请列出十二宫，对比北派河洛与中州派的生年四化，并说明差异。
+```
+
+该示例的命宫在戌，身宫在午，五行局为土五局。庚年两派的差异在化科。
+
+| 流派 | 化禄 | 化权 | 化科 | 化忌 |
+| --- | --- | --- | --- | --- |
+| 北派河洛 | 太阳入仆役 | 武曲入官禄 | **太阴入父母** | 天同入田宅 |
+| 中州派 | 太阳入仆役 | 武曲入官禄 | **天府入命宫** | 天同入田宅 |
+
+继续追问运限时，可以指定年份和关注的宫位。
+
+```text
+沿用这张盘，按北派河洛看农历 2025 年的事业。
+请分别列出本命、大限、流年的官禄宫，以及生年、大限和流年四化分别落在哪些本命宫位。
+```
+
+这张盘的本命官禄在辰，坐武曲、天相。到了农历 2025 年，大限官禄叠本命福德，流年官禄叠本命兄弟。读盘时先分清正在看哪一层，就能看懂为什么三处都叫“官禄”，却落在不同位置。
+
+如果这张对照表帮你找到了两张盘的差异，欢迎给[项目](https://github.com/zcywazzt/ziwei-doushu)点一颗 **Star**，下次核盘时方便找回来。
 
 ## 功能
 
@@ -51,29 +88,6 @@ npm run build
 将生成的 `dist/ziwei-doushu` 目录复制到上表对应位置。源码版和离线包共用同一份 [SKILL.md](SKILL.md)。`agents/openai.yaml` 只提供可选的 Codex 界面信息。离线包附带第三方许可声明。
 
 </details>
-
-## 快速开始
-
-在上述客户端中均可使用同一条请求。
-
-```text
-请使用 ziwei-doushu 排盘。公历 2000 年 2 月 5 日 08:30，女，按当地钟表时间。
-请列出十二宫，对比北派河洛与中州派的生年四化，并说明差异。
-```
-
-该示例的命宫在戌，身宫在午，五行局为土五局。庚年两派的差异在化科。
-
-| 流派 | 化禄 | 化权 | 化科 | 化忌 |
-| --- | --- | --- | --- | --- |
-| 北派河洛 | 太阳入仆役 | 武曲入官禄 | **太阴入父母** | 天同入田宅 |
-| 中州派 | 太阳入仆役 | 武曲入官禄 | **天府入命宫** | 天同入田宅 |
-
-继续追问运限时，可以指定年份和关注的宫位。
-
-```text
-沿用这张盘，按北派河洛看农历 2025 年的事业。
-请分别列出本命、大限、流年的官禄宫，以及生年、大限和流年四化分别落在哪些本命宫位。
-```
 
 ## 命令行
 
