@@ -21,7 +21,7 @@ DeepSeek Harness (DSH) · Claude Code · WorkBuddy · Codex
 
 **同一个出生时间，为什么一张盘写太阴化科，另一张却写天府化科？** 这个 Skill 把北派河洛和中州派的四化表分开计算。你可以在对话里追问某颗星为什么落在这里，也可以把两张盘导出，逐宫核对。
 
-- **学斗数**　从一条判断追到宫位、星曜和四化，再对照[讲义页码](references/sources.md)查原文。
+- **学斗数**　从一条判断追到宫位、星曜和四化，核对四化从哪里来、落到哪一宫。
 - **核对命盘**　遇到晚子时或闰月，换一个参数重排，看看哪些宫位变了。
 - **做自己的工具**　排盘脚本可独立离线运行，输出 JSON 或 Markdown。使用聊天客户端时，请留意它对出生资料的处理方式。
 
@@ -160,7 +160,6 @@ node scripts/chart.cjs --calendar lunar --date 2023-02-16 --leap --time 23:10 --
 | [宫位与星曜](references/reading.md) | 十二宫、十四正曜与专题读法 |
 | [北派河洛](references/heluo.md) | 来因宫、生年四化、自化与飞宫 |
 | [中州派](references/zhongzhou.md) | 星系组合、三方四正与借星安宫 |
-| [参考书目](references/sources.md) | 讲义页码、四化表差异与计算范围 |
 
 ## 参与贡献
 
@@ -172,7 +171,7 @@ node scripts/chart.cjs --calendar lunar --date 2023-02-16 --leap --time 23:10 --
 npm test
 ```
 
-[排盘测试](test/chart.test.cjs)覆盖历法边界、星位、四化和运限。[书例测试](test/books.test.cjs)核对参考资料中明确给出的条件。[离线包测试](test/portable.test.cjs)在临时目录模拟各平台路径，对比离线包和源码的输出，不覆盖客户端界面和自动发现。提交规则变更时，请附上相应的测试用例。
+[排盘测试](test/chart.test.cjs)覆盖历法边界、星位、四化和运限。[命例测试](test/examples.test.cjs)核对星位、四化和大限叠宫。[离线包测试](test/portable.test.cjs)在临时目录模拟各平台路径，对比离线包和源码的输出，不覆盖客户端界面和自动发现。提交规则变更时，请附上相应的测试用例。
 
 传统术数解读仅供文化研究与自我观察。
 

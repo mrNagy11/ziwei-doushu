@@ -21,7 +21,7 @@ By [此间星使SZ](https://github.com/zcywazzt) · [MIT License](#license)
 
 **Why does one chart mark Tai Yin with Hua Ke while another marks Tian Fu?** In Ziwei Doushu, a form of traditional Chinese astrology also known as Purple Star Astrology, schools sometimes assign the same transformation to different stars. This Agent Skill lets you compare two calculations and trace each result to its rule.
 
-- **Studying a chart?** Ask which palace, star and transformation support a reading. Follow the [source notes](references/sources.md) to the relevant pages in the Chinese texts.
+- **Studying a chart?** Ask which palace, star and transformation support a reading. Trace each transformation from its source to its destination palace.
 - **Checking two charts?** Change the late-night rollover or leap-month setting and compare the placements.
 - **Building a tool?** Run the chart engine offline and use its JSON or Markdown output. If you share birth data with a chat client, its own privacy settings apply.
 
@@ -172,7 +172,6 @@ The detailed reading guides are in Chinese.
 | [Palaces and stars](references/reading.md) | Twelve palaces, fourteen principal stars and reading by topic |
 | [Northern Heluo](references/heluo.md) | Origin palace, transformations and their directions |
 | [Zhongzhou](references/zhongzhou.md) | Star combinations, trines and borrowing from opposite palaces |
-| [Sources](references/sources.md) | Page references, school differences and calculation limits |
 
 ## Contribute
 
@@ -184,7 +183,7 @@ Run the tests from the repository root.
 npm test
 ```
 
-The suite covers [chart rules](test/chart.test.cjs), [examples from the texts](test/books.test.cjs) and [offline bundle output](test/portable.test.cjs). The bundle tests simulate installation paths without launching the clients. Add a regression test when changing a rule.
+The suite covers [chart rules](test/chart.test.cjs), [worked chart examples](test/examples.test.cjs) and [offline bundle output](test/portable.test.cjs). The bundle tests simulate installation paths without launching the clients. Add a regression test when changing a rule.
 
 Traditional astrology is presented for cultural study and personal reflection.
 

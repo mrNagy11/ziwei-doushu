@@ -38,7 +38,7 @@ node scripts/chart.cjs --calendar lunar --date 2023-02-16 --leap --time 23:10 --
 
 ## 断命
 
-先读 [宫位与取象](references/reading.md)。按需读 [中州星系](references/zhongzhou.md) 或 [北派河洛](references/heluo.md)。核对出处、口径或争议时查 [资料说明](references/sources.md)。
+先读 [宫位与取象](references/reading.md)。按需读 [中州星系](references/zhongzhou.md) 或 [北派河洛](references/heluo.md)。核对两派差异时查 [四化与叠宫规则](references/sources.md)。
 
 1. 先用一句白话回答用户的问题。综合命读由命身与迁移起，串起财官、关系、生活和内在感受，再谈所问运限。全十二宫逐宫给落点，避免把一颗星的解释重复十二遍。
 2. 每个重要判断给出宫位和星化、如何推到生活场景、什么条件会使表现不同。区分原盘事实、传统解释和可核对的现实建议。没有足够证据就保留两种解释并给区分问题。
