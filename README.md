@@ -9,13 +9,13 @@
 DeepSeek Harness (DSH) · Claude Code · WorkBuddy · Codex
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Tests](https://github.com/zcywazzt/ziwei-doushu/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/zcywazzt/ziwei-doushu/actions/workflows/test.yml)
-[![Release](https://img.shields.io/github/v/release/zcywazzt/ziwei-doushu)](https://github.com/zcywazzt/ziwei-doushu/releases/latest)
+[![Tests](https://github.com/mrNagy11/ziwei-doushu/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/mrNagy11/ziwei-doushu/actions/workflows/test.yml)
+[![Release](https://img.shields.io/github/v/release/mrNagy11/ziwei-doushu)](https://github.com/mrNagy11/ziwei-doushu/releases/latest)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-43853d?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 
-[下载离线包](https://github.com/zcywazzt/ziwei-doushu/releases/latest/download/ziwei-doushu-portable.zip) · [快速开始](#快速开始) · [安装](#安装) · [命令行](#命令行) · [排盘规则](#排盘规则) · [参与贡献](#参与贡献)
+[下载离线包](https://github.com/mrNagy11/ziwei-doushu/releases/latest/download/ziwei-doushu-portable.zip) · [快速开始](#快速开始) · [安装](#安装) · [命令行](#命令行) · [排盘规则](#排盘规则) · [参与贡献](#参与贡献)
 
-作者 [此间星使SZ](https://github.com/zcywazzt) · [MIT 开源协议](#开源协议)
+作者 [此间星使SZ](https://github.com/mrNagy11) · [MIT 开源协议](#开源协议)
 
 </div>
 
@@ -50,7 +50,7 @@ DeepSeek Harness (DSH) · Claude Code · WorkBuddy · Codex
 
 这张盘的本命官禄在辰，坐武曲、天相。到了农历 2025 年，大限官禄叠本命福德，流年官禄叠本命兄弟。读盘时先分清正在看哪一层，就能看懂为什么三处都叫“官禄”，却落在不同位置。
 
-如果这张对照表帮你找到了两张盘的差异，欢迎给[项目](https://github.com/zcywazzt/ziwei-doushu)点一颗 **Star**，下次核盘时方便找回来。
+如果这张对照表帮你找到了两张盘的差异，欢迎给[项目](https://github.com/mrNagy11/ziwei-doushu)点一颗 **Star**，下次核盘时方便找回来。
 
 ## 功能
 
@@ -61,7 +61,7 @@ DeepSeek Harness (DSH) · Claude Code · WorkBuddy · Codex
 
 ## 安装
 
-推荐下载 [ziwei-doushu-portable.zip](https://github.com/zcywazzt/ziwei-doushu/releases/latest/download/ziwei-doushu-portable.zip)。同一份安装包适用于下列客户端。排盘需要本地 [Node.js](https://nodejs.org/) 20 或更高版本和命令执行权限。离线包内置排盘依赖，无需 npm。
+推荐下载 [ziwei-doushu-portable.zip](https://github.com/mrNagy11/ziwei-doushu/releases/latest/download/ziwei-doushu-portable.zip)。同一份安装包适用于下列客户端。排盘需要本地 [Node.js](https://nodejs.org/) 20 或更高版本和命令执行权限。离线包内置排盘依赖，无需 npm。
 
 解压后将整个 `ziwei-doushu` 文件夹复制到对应的技能目录。以下路径相对项目根目录，`~/` 表示用户主目录。任选一处安装即可。
 
@@ -78,7 +78,7 @@ DeepSeek Harness (DSH) · Claude Code · WorkBuddy · Codex
 <summary>从源码构建离线包</summary>
 
 ```sh
-git clone https://github.com/zcywazzt/ziwei-doushu.git
+git clone https://github.com/mrNagy11/ziwei-doushu.git
 cd ziwei-doushu
 npm ci --ignore-scripts --no-audit --no-fund
 npm test
@@ -171,7 +171,7 @@ node scripts/chart.cjs --date 2000-02-04 --time 23:00 --gender 女 --zi both --y
 
 ## 参与贡献
 
-欢迎提交 [Issue](https://github.com/zcywazzt/ziwei-doushu/issues) 或 [Pull Request](https://github.com/zcywazzt/ziwei-doushu/pulls)。反馈排盘差异时，请提供可复现的命令、预期结果、实际结果和参考版本。请使用虚构生辰，避免公开个人信息。
+欢迎提交 [Issue](https://github.com/mrNagy11/ziwei-doushu/issues) 或 [Pull Request](https://github.com/mrNagy11/ziwei-doushu/pulls)。反馈排盘差异时，请提供可复现的命令、预期结果、实际结果和参考版本。请使用虚构生辰，避免公开个人信息。
 
 在仓库根目录运行测试。
 
@@ -185,7 +185,7 @@ npm test
 
 ## 开源协议
 
-Copyright © 2026 [此间星使SZ](https://github.com/zcywazzt)
+Copyright © 2026 [此间星使SZ](https://github.com/mrNagy11)
 
 项目代码和文档采用 [MIT License](LICENSE)。允许商用、修改和再分发。复制或分发本软件或其实质性部分时，请保留版权声明与许可声明。
 
@@ -214,6 +214,6 @@ Copyright © 2026 [此间星使SZ](https://github.com/zcywazzt)
 ▀▀▀▀▀▀▀ ▀▀      ▀▀ ▀▀ ▀ ▀▀  ▀
 </pre>
 
-[微信打开](http://weixin.qq.com/r/mp/p0yIkN-EUoItrZvz9xm1) · [保存二维码](https://github.com/zcywazzt/ziwei-doushu/releases/download/v0.2.2/wechat.png) · [离线扫码页](https://github.com/zcywazzt/ziwei-doushu/releases/download/v0.2.2/wechat-text.html) · [SVG](assets/wechat.svg)
+[微信打开](http://weixin.qq.com/r/mp/p0yIkN-EUoItrZvz9xm1) · [保存二维码](https://github.com/mrNagy11/ziwei-doushu/releases/download/v0.2.2/wechat.png) · [离线扫码页](https://github.com/mrNagy11/ziwei-doushu/releases/download/v0.2.2/wechat-text.html) · [SVG](assets/wechat.svg)
 
 </details>

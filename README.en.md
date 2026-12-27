@@ -9,13 +9,13 @@
 DeepSeek Harness (DSH) · Claude Code · WorkBuddy · Codex
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Tests](https://github.com/zcywazzt/ziwei-doushu/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/zcywazzt/ziwei-doushu/actions/workflows/test.yml)
-[![Release](https://img.shields.io/github/v/release/zcywazzt/ziwei-doushu)](https://github.com/zcywazzt/ziwei-doushu/releases/latest)
+[![Tests](https://github.com/mrNagy11/ziwei-doushu/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/mrNagy11/ziwei-doushu/actions/workflows/test.yml)
+[![Release](https://img.shields.io/github/v/release/mrNagy11/ziwei-doushu)](https://github.com/mrNagy11/ziwei-doushu/releases/latest)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-43853d?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 
-[Offline bundle](https://github.com/zcywazzt/ziwei-doushu/releases/latest/download/ziwei-doushu-portable.zip) · [Quick start](#quick-start) · [Install](#install) · [CLI](#cli) · [Chart conventions](#chart-conventions) · [Contribute](#contribute)
+[Offline bundle](https://github.com/mrNagy11/ziwei-doushu/releases/latest/download/ziwei-doushu-portable.zip) · [Quick start](#quick-start) · [Install](#install) · [CLI](#cli) · [Chart conventions](#chart-conventions) · [Contribute](#contribute)
 
-By [此间星使SZ](https://github.com/zcywazzt) · [MIT License](#license)
+By [此间星使SZ](https://github.com/mrNagy11) · [MIT License](#license)
 
 </div>
 
@@ -52,7 +52,7 @@ ten-year and annual Career Palaces fall. Explain each placement in English.
 
 The natal Career Palace (官禄) holds Wu Qu (武曲) and Tian Xiang (天相). The ten-year Career Palace falls on the natal Wellbeing Palace (福德), while the annual Career Palace falls on the natal Siblings Palace (兄弟). Each layer uses the same twelve positions with a different starting point.
 
-If this comparison helped you track down a discrepancy, **star [the repository](https://github.com/zcywazzt/ziwei-doushu)** to keep the examples handy.
+If this comparison helped you track down a discrepancy, **star [the repository](https://github.com/mrNagy11/ziwei-doushu)** to keep the examples handy.
 
 ## Features
 
@@ -63,7 +63,7 @@ If this comparison helped you track down a discrepancy, **star [the repository](
 
 ## Install
 
-Download [ziwei-doushu-portable.zip](https://github.com/zcywazzt/ziwei-doushu/releases/latest/download/ziwei-doushu-portable.zip). The bundle includes the chart dependencies. You need [Node.js](https://nodejs.org/) 20 or later and permission to run local commands. The bundle works without npm.
+Download [ziwei-doushu-portable.zip](https://github.com/mrNagy11/ziwei-doushu/releases/latest/download/ziwei-doushu-portable.zip). The bundle includes the chart dependencies. You need [Node.js](https://nodejs.org/) 20 or later and permission to run local commands. The bundle works without npm.
 
 Extract the entire `ziwei-doushu` folder to **one** location for your client. Paths starting with `~/` are relative to your home directory. Other paths start at the project root.
 
@@ -80,7 +80,7 @@ Reopen the project or start a new session. If the skill is missing, check for an
 <summary>Build the offline bundle from source</summary>
 
 ```sh
-git clone https://github.com/zcywazzt/ziwei-doushu.git
+git clone https://github.com/mrNagy11/ziwei-doushu.git
 cd ziwei-doushu
 npm ci --ignore-scripts --no-audit --no-fund
 npm test
@@ -183,7 +183,7 @@ The detailed reading guides are in Chinese.
 
 ## Contribute
 
-Open an [issue](https://github.com/zcywazzt/ziwei-doushu/issues) or a [pull request](https://github.com/zcywazzt/ziwei-doushu/pulls). For a chart discrepancy, include a reproducible command with fictional data, expected and actual results, and the source or software version you compared against.
+Open an [issue](https://github.com/mrNagy11/ziwei-doushu/issues) or a [pull request](https://github.com/mrNagy11/ziwei-doushu/pulls). For a chart discrepancy, include a reproducible command with fictional data, expected and actual results, and the source or software version you compared against.
 
 Run the tests from the repository root.
 
@@ -197,7 +197,7 @@ Traditional astrology is presented for cultural study and personal reflection.
 
 ## License
 
-Copyright © 2026 [此间星使SZ](https://github.com/zcywazzt)
+Copyright © 2026 [此间星使SZ](https://github.com/mrNagy11)
 
 Code and documentation are available under the [MIT License](LICENSE). Retain the copyright and permission notices in copies or substantial portions. Bundled dependencies retain their own licenses in `THIRD_PARTY_NOTICES.txt`.
 
@@ -224,6 +224,6 @@ Code and documentation are available under the [MIT License](LICENSE). Retain th
 ▀▀▀▀▀▀▀ ▀▀      ▀▀ ▀▀ ▀ ▀▀  ▀
 </pre>
 
-[Open in WeChat](http://weixin.qq.com/r/mp/p0yIkN-EUoItrZvz9xm1) · [Save QR code](https://github.com/zcywazzt/ziwei-doushu/releases/download/v0.2.2/wechat.png) · [Offline QR page](https://github.com/zcywazzt/ziwei-doushu/releases/download/v0.2.2/wechat-text.html) · [SVG](assets/wechat.svg)
+[Open in WeChat](http://weixin.qq.com/r/mp/p0yIkN-EUoItrZvz9xm1) · [Save QR code](https://github.com/mrNagy11/ziwei-doushu/releases/download/v0.2.2/wechat.png) · [Offline QR page](https://github.com/mrNagy11/ziwei-doushu/releases/download/v0.2.2/wechat-text.html) · [SVG](assets/wechat.svg)
 
 </details>
