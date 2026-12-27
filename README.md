@@ -181,8 +181,6 @@ npm test
 
 [排盘测试](test/chart.test.cjs)覆盖历法边界、星位、四化和运限。[命例测试](test/examples.test.cjs)核对星位、四化和大限叠宫。[离线包测试](test/portable.test.cjs)在临时目录模拟各平台路径，对比离线包和源码的输出，不覆盖客户端界面和自动发现。提交规则变更时，请附上相应的测试用例。
 
-传统术数解读仅供文化研究与自我观察。
-
 ## 开源协议
 
 Copyright © 2026 [此间星使SZ](https://github.com/mrNagy11)
@@ -193,8 +191,14 @@ Copyright © 2026 [此间星使SZ](https://github.com/mrNagy11)
 
 ## 微信交流
 
+<p align="center"><strong>更多紫微知识，可以关注：</strong></p>
+
 <p align="center">
   <a href="http://weixin.qq.com/r/mp/p0yIkN-EUoItrZvz9xm1"><img src="assets/wechat.png" width="360" alt="此间星使SZ 微信二维码"></a>
   <br>
   微信搜一搜 <strong>此间星使SZ</strong> · <a href="https://github.com/mrNagy11/ziwei-doushu/releases/download/v0.2.2/wechat.html">离线扫码页</a>
 </p>
+
+## 免责声明
+
+本项目旨在弘扬国学文化，分享紫微斗数的传统理论与排盘方法。排盘结果及相关解读仅供学习、研究与交流，不代表对未来的确定预测。请理性看待，涉及健康、投资、婚姻等重要决定时，切勿仅凭命盘作出判断。

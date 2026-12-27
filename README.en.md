@@ -193,8 +193,6 @@ npm test
 
 The suite covers [chart rules](test/chart.test.cjs), [worked chart examples](test/examples.test.cjs) and [offline bundle output](test/portable.test.cjs). The bundle tests simulate installation paths without launching the clients. Add a regression test when changing a rule.
 
-Traditional astrology is presented for cultural study and personal reflection.
-
 ## License
 
 Copyright © 2026 [此间星使SZ](https://github.com/mrNagy11)
@@ -203,8 +201,14 @@ Code and documentation are available under the [MIT License](LICENSE). Retain th
 
 ## WeChat
 
+<p align="center"><strong>For more on Ziwei Doushu, follow 此间星使SZ on WeChat.</strong></p>
+
 <p align="center">
   <a href="http://weixin.qq.com/r/mp/p0yIkN-EUoItrZvz9xm1"><img src="assets/wechat.png" width="360" alt="WeChat QR code for 此间星使SZ"></a>
   <br>
   Search for <strong>此间星使SZ</strong> on WeChat · <a href="https://github.com/mrNagy11/ziwei-doushu/releases/download/v0.2.2/wechat.html">Offline QR page</a>
 </p>
+
+## Disclaimer
+
+This project promotes the study of traditional Chinese culture by sharing the principles and charting methods of Ziwei Doushu. Charts and interpretations are for learning, research and discussion. They cannot predict the future with certainty. Do not base important decisions about health, finances or relationships solely on a chart.
