@@ -113,6 +113,14 @@ node scripts/chart.cjs --date 2000-02-05 --time 08:30 --gender 女 --school helu
 node scripts/chart.cjs --calendar lunar --date 2023-02-16 --leap --time 23:10 --gender 男 --school zhongzhou --zi 00
 ```
 
+**晚子时换日对照**
+
+```sh
+node scripts/chart.cjs --date 2000-02-04 --time 23:00 --gender 女 --zi both --year 2025 --markdown
+```
+
+这个例子正好跨农历年。按 23 时换日，命宫在寅，农历 2025 年虚岁 26。按 0 时换日，命宫在丑，虚岁 27。输入原始出生时间即可。去掉 `--markdown` 后，JSON 的 `换日对照` 数组依次给出 23 时、0 时两份完整命盘。
+
 | 参数 | 取值 | 默认值 |
 | --- | --- | --- |
 | `--date` | 出生日期，`YYYY-MM-DD`，1900–2099 年 | 必填 |
@@ -121,7 +129,7 @@ node scripts/chart.cjs --calendar lunar --date 2023-02-16 --leap --time 23:10 --
 | `--calendar` | `solar` 公历，`lunar` 农历 | `solar` |
 | `--leap` | 仅在农历闰月时添加 | 关闭 |
 | `--school` | `heluo` 北派河洛，`zhongzhou` 中州派 | `heluo` |
-| `--zi` | `23` 晚上十一点换日，`00` 午夜换日 | `23` |
+| `--zi` | `23` 晚上十一点换日，`00` 午夜换日，`both` 两盘对照 | `23` |
 | `--year` | 目标农历年，限虚岁 1–120 | 省略时不展开限年叠宫 |
 | `--markdown` | 用中文表格显示命盘及所选年份的运限摘要 | 关闭，输出完整 JSON |
 

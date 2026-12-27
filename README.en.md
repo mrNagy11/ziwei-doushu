@@ -115,6 +115,14 @@ node scripts/chart.cjs --date 2000-02-05 --time 08:30 --gender 女 --school helu
 node scripts/chart.cjs --calendar lunar --date 2023-02-16 --leap --time 23:10 --gender 男 --school zhongzhou --zi 00
 ```
 
+**Compare both day boundaries**
+
+```sh
+node scripts/chart.cjs --date 2000-02-04 --time 23:00 --gender 女 --zi both --year 2025 --markdown
+```
+
+Enter the original local time. This example crosses Lunar New Year. With an 11 pm rollover the Life Palace is at Yin (寅) and the traditional age in lunar year 2025 is 26. With a midnight rollover the results are Chou (丑) and 27. Omit `--markdown` to get both charts in the JSON array `换日对照`, in 11 pm then midnight order.
+
 | Option | Accepted values | Default |
 | --- | --- | --- |
 | `--date` | Birth date as `YYYY-MM-DD`, 1900–2099 | Required |
@@ -123,7 +131,7 @@ node scripts/chart.cjs --calendar lunar --date 2023-02-16 --leap --time 23:10 --
 | `--calendar` | `solar` (Gregorian) or `lunar` (Chinese lunar calendar) | `solar` |
 | `--leap` | Set only for a lunar leap month | Off |
 | `--school` | `heluo` or `zhongzhou` | `heluo` |
-| `--zi` | Start the next day at `23` (11 pm) or `00` (midnight) | `23` |
+| `--zi` | `23` (11 pm), `00` (midnight), or `both` to compare | `23` |
 | `--year` | Target lunar year, traditional age 1–120 | No annual overlay |
 | `--markdown` | Print a chart table and optional period summary | Full JSON |
 

@@ -36,6 +36,8 @@ node scripts/chart.cjs --calendar lunar --date 2023-02-16 --leap --time 23:10 --
 
 用户需要可复制的中文命盘表时，在命令末尾加 `--markdown`。需要杂曜、三合和完整叠宫时读取默认 JSON。仅在用户要求保存时写入文件。
 
+晚子时换日口径未定或用户要求核对时，用同一出生日期和当地时间加 `--zi both`。不要手动把日期加一天。JSON 的 `换日对照` 按 23 时、0 时的顺序给出两盘，分别核对农历、命身宫、生年四化和所问年份的虚岁。结果相同只讲一次。若连出生日期或时间本身也不确定，应分别输入候选时间。
+
 ## 断命
 
 先读 [宫位与取象](references/reading.md)。按需读 [中州星系](references/zhongzhou.md) 或 [北派河洛](references/heluo.md)。核对两派差异时查 [四化与叠宫规则](references/sources.md)。

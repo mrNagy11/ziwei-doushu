@@ -55,3 +55,17 @@ test('中文表按命宫起排，两派分开显示飞化和运限', t => {
     if(school==='heluo') for(const p of a.十二宫) assert.ok(text.includes(p.宫干飞化.join(' | ')))
   }
 })
+
+test('离线版换日表分列虚岁，非晚子时不重复整盘',t=>{
+  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'ziwei-boundary-'))
+  t.after(()=>fs.rmSync(tmp,{recursive:true,force:true}))
+  build(tmp)
+  const render=(time,year)=>execFileSync(process.execPath,[path.join(tmp,'scripts/chart.cjs'),
+    '--date','2000-02-04','--time',time,'--gender','女','--zi','both','--year',year,'--markdown'],{encoding:'utf8'})
+  const md=render('23:00','2025')
+  assert.ok(md.includes('| 2025 年虚岁 | 26 | 27 |'))
+  assert.equal(md.split('| 宫位 |').length,3)
+  const same=render('22:59','2000')
+  assert.ok(same.includes('| 大限命宫落本命 | 未起限 | 未起限 |'))
+  assert.equal(same.split('| 宫位 |').length,2)
+})

@@ -21,6 +21,12 @@ function chart(args) {
   options.markdown = {type:'boolean'}
   const {values:v, tokens} = parseArgs({args, options, tokens:true})
   if (new Set(tokens.map(t=>t.name)).size !== tokens.length) throw Error('请勿重复传参')
+  if (v.zi === 'both') {
+    return {换日对照: ['23','00'].map(zi=>singleChart({...v,zi}))}
+  }
+  return singleChart(v)
+}
+function singleChart(v) {
   const {date,time,gender,school='heluo',calendar='solar',zi='23',leap=false,year} = v
   if (!Object.hasOwn(tables,school) || !['solar','lunar'].includes(calendar) ||
       (leap && calendar !== 'lunar') || !['23','00'].includes(zi)) throw Error('检查流派、历法、闰月或换日选项')
@@ -80,6 +86,25 @@ function chart(args) {
   return out
 }
 function markdown(a) {
+  if (a.换日对照) {
+    const [early, midnight] = a.换日对照
+    const lines = ['# 换日对照', '', '| 项目 | 23 时换日 | 0 时换日 |', '| --- | --- | --- |']
+    const row = (label, read) => lines.push('| '+[label,read(early),read(midnight)].join(' | ')+' |')
+    for (const key of ['排盘农历','年干支','命宫','身宫','五行局','来因宫']) {
+      if (early[key]) row(key, p=>p[key])
+    }
+    row('生年四化', p=>p.生年四化.join('、'))
+    if (early.运限) {
+      row(early.运限.农历年+' 年虚岁', p=>p.运限.虚岁)
+      row('大限命宫落本命', p=>p.运限.大限.命宫落本命 ?? '未起限')
+    }
+    if (early.排盘农历===midnight.排盘农历) {
+      lines.push('', '这个时刻两种规则排盘一致，以下仅列一份。','',markdown(early))
+    } else {
+      for (const p of a.换日对照) lines.push('',markdown(p).replace('# 紫微斗数命盘','# '+p.换日+'换日'))
+    }
+    return lines.join('\n')
+  }
   const ps = a.十二宫
   const start = ps.findIndex(p=>p.宫==='命宫')
   const ordered = ps.map((_,i)=>ps[(start-i+12)%12])

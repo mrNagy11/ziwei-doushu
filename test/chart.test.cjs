@@ -59,3 +59,34 @@ test('拒绝无效参数',()=>{
     [undefined,undefined,'--school unknown'],[undefined,undefined,'--gender 男']])
     assert.throws(()=>run(...args))
 })
+
+test('除夕到初一的时辰分界，公农历和两种换日口径互校',()=>{
+  const cases=[
+    ['00:59','早子时','丑丑'],['01:00','丑时','子寅'],['22:59','亥时','寅子'],
+    ['23:00','晚子时','丑丑'],['23:59','晚子时','丑丑'],['00:00','早子时','寅寅']
+  ]
+  for(const [time,hour,pair] of cases){
+    const next=time==='00:00'
+    const date=next?'2000-02-05':'2000-02-04'
+    const lunar=next?'2000-01-01':'1999-12-29'
+    const args='--zi both --year 2025'
+    const solarCharts=run(date,time,args).换日对照
+    const lunarCharts=run(lunar,time,args+' --calendar lunar').换日对照
+    assert.equal(solarCharts.length,2)
+    for(const [i,a] of solarCharts.entries()){
+      const rollover=i===0 && hour==='晚子时'
+      assert.equal(a.时辰,hour)
+      assert.equal(a.命宫+a.身宫,rollover?'寅寅':pair)
+      assert.equal(a.年干支,next||rollover?'庚辰':'己卯')
+      assert.equal(a.运限.虚岁,next||rollover?26:27)
+      assert.deepEqual(a,run(date,time,'--year 2025'+(i?' --zi 00':'')))
+      assert.deepEqual({...lunarCharts[i],输入:a.输入,出生公历:a.出生公历},a)
+      assert.deepEqual(lunarCharts[i].出生公历.split('-').map(Number),date.split('-').map(Number))
+    }
+  }
+})
+test('闰月十五晚子时按不同日期安命',()=>{
+  const [a,b]=run('2023-02-15','23:00','--calendar lunar --leap --school zhongzhou --zi both').换日对照
+  assert.deepEqual([a.命宫,b.命宫],['辰','卯'])
+  assert.deepEqual(a.十二宫,run('2023-04-06','00:00','--school zhongzhou').十二宫)
+})

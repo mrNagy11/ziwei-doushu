@@ -3,7 +3,7 @@
     "iztro": "2.7.1"
   },
   "name": "ziwei-doushu",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "scripts": {
     "test": "node --test",
     "build": "node scripts/portable.cjs"
