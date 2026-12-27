@@ -193,27 +193,8 @@ Copyright © 2026 [此间星使SZ](https://github.com/mrNagy11)
 
 ## 微信交流
 
-<details>
-<summary><strong>此间星使SZ</strong> · 查看微信二维码</summary>
-
-<pre>
-█▀▀▀▀▀█ █▄▄▀█ ▀▀▄▄█ ▀ █▀▀▀▀▀█
-█ ███ █   █▀▀█▄▄ █▄ █ █ ███ █
-█ ▀▀▀ █ █▀▀█ ▀▄ ▄ █ ▄ █ ▀▀▀ █
-▀▀▀▀▀▀▀ █ █▄█ ▀ █ █▄█ ▀▀▀▀▀▀▀
-█▀█  █▀ ▀██   ▄▀▄ ▄▄▀▀██▀  ██
-▀▄▀▄▀▄▀▄ ▄ ▀  ▀▀▄▀▀▀▄ ▄ █▀▀ ▀
-▄▀▄▄ █▀  █ ▀██▄▀█▄▀▄█▀██  ▄▄█
-▄█ █▄▀▀▀▀█ ▄█ ▀▀▄ ▄█▄ ▄▀█▀  ▀
-▀▄ ▄██▀▀▀▀  ▀ ▄▄▀ ▄▄█▄█▄ █▄▄█
-▀▀▀█▄ ▀▄▄█ ▀   ██▀▀█ █▀ █   ▀
-▀▀▀ ▀▀▀▀█▄▄█ ▄▄ █ █▀█▀▀▀██▄▀▄
-█▀▀▀▀▀█ ▄ ▀▀▄ ▀█ ▀▀▄█ ▀ █▄  █
-█ ███ █  █▀▄█▄█▄█▄▄▀██▀▀█▄  ▄
-█ ▀▀▀ █ █ █▀▀▀█▀ ▀█ ▄  ▄▀▄ ▀▀
-▀▀▀▀▀▀▀ ▀▀      ▀▀ ▀▀ ▀ ▀▀  ▀
-</pre>
-
-[微信打开](http://weixin.qq.com/r/mp/p0yIkN-EUoItrZvz9xm1) · [保存二维码](https://github.com/mrNagy11/ziwei-doushu/releases/download/v0.2.2/wechat.png) · [离线扫码页](https://github.com/mrNagy11/ziwei-doushu/releases/download/v0.2.2/wechat-text.html) · [SVG](assets/wechat.svg)
-
-</details>
+<p align="center">
+  <a href="http://weixin.qq.com/r/mp/p0yIkN-EUoItrZvz9xm1"><img src="assets/wechat.png" width="360" alt="此间星使SZ 微信二维码"></a>
+  <br>
+  微信搜一搜 <strong>此间星使SZ</strong> · <a href="https://github.com/mrNagy11/ziwei-doushu/releases/download/v0.2.2/wechat.html">离线扫码页</a>
+</p>

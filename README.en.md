@@ -203,27 +203,8 @@ Code and documentation are available under the [MIT License](LICENSE). Retain th
 
 ## WeChat
 
-<details>
-<summary><strong>此间星使SZ</strong> · Show QR code</summary>
-
-<pre>
-█▀▀▀▀▀█ █▄▄▀█ ▀▀▄▄█ ▀ █▀▀▀▀▀█
-█ ███ █   █▀▀█▄▄ █▄ █ █ ███ █
-█ ▀▀▀ █ █▀▀█ ▀▄ ▄ █ ▄ █ ▀▀▀ █
-▀▀▀▀▀▀▀ █ █▄█ ▀ █ █▄█ ▀▀▀▀▀▀▀
-█▀█  █▀ ▀██   ▄▀▄ ▄▄▀▀██▀  ██
-▀▄▀▄▀▄▀▄ ▄ ▀  ▀▀▄▀▀▀▄ ▄ █▀▀ ▀
-▄▀▄▄ █▀  █ ▀██▄▀█▄▀▄█▀██  ▄▄█
-▄█ █▄▀▀▀▀█ ▄█ ▀▀▄ ▄█▄ ▄▀█▀  ▀
-▀▄ ▄██▀▀▀▀  ▀ ▄▄▀ ▄▄█▄█▄ █▄▄█
-▀▀▀█▄ ▀▄▄█ ▀   ██▀▀█ █▀ █   ▀
-▀▀▀ ▀▀▀▀█▄▄█ ▄▄ █ █▀█▀▀▀██▄▀▄
-█▀▀▀▀▀█ ▄ ▀▀▄ ▀█ ▀▀▄█ ▀ █▄  █
-█ ███ █  █▀▄█▄█▄█▄▄▀██▀▀█▄  ▄
-█ ▀▀▀ █ █ █▀▀▀█▀ ▀█ ▄  ▄▀▄ ▀▀
-▀▀▀▀▀▀▀ ▀▀      ▀▀ ▀▀ ▀ ▀▀  ▀
-</pre>
-
-[Open in WeChat](http://weixin.qq.com/r/mp/p0yIkN-EUoItrZvz9xm1) · [Save QR code](https://github.com/mrNagy11/ziwei-doushu/releases/download/v0.2.2/wechat.png) · [Offline QR page](https://github.com/mrNagy11/ziwei-doushu/releases/download/v0.2.2/wechat-text.html) · [SVG](assets/wechat.svg)
-
-</details>
+<p align="center">
+  <a href="http://weixin.qq.com/r/mp/p0yIkN-EUoItrZvz9xm1"><img src="assets/wechat.png" width="360" alt="WeChat QR code for 此间星使SZ"></a>
+  <br>
+  Search for <strong>此间星使SZ</strong> on WeChat · <a href="https://github.com/mrNagy11/ziwei-doushu/releases/download/v0.2.2/wechat.html">Offline QR page</a>
+</p>
